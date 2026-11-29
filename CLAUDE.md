@@ -137,8 +137,8 @@ The full reference is [`COMMIT_CONVENTION.md`](COMMIT_CONVENTION.md). A summary 
    never references a private repository's issue, `Closes` lines included. Describe what the work needs in plain
    words; a neutral term such as "the specification" or "a decision" is fine. Traceability runs one way: the private
    documentation links the public issue or PR.
-6. **Use the canonical triage labels** in every tracker: `needs-triage`, `needs-info`, `ready-for-agent`,
-   `ready-for-human`, `wontfix`. Create them in a new repository before triaging there.
+6. **Use the canonical triage labels** in every tracker: `needs-triage`, `ready-for-agent`, `wontfix`. Create them
+   in a new repository before triaging there.
 
 ---
 
